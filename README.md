@@ -16,6 +16,87 @@ Réveil connecté qu'on éteint en lançant des sorts avec l'Apple Watch.
 - [ ] Un portail de statistiques
 - [ ] Un mode entraînement
 
+## Démarrer
+
+**Prérequis :** Xcode (testé avec la version 27.2) avec les simulateurs iOS et watchOS, Docker, et Node.js pour les tests de l'API.
+
+### 1. Récupérer le projet
+
+```bash
+git clone https://github.com/mdevcdso/WakeSpell.git
+cd WakeSpell
+```
+
+### 2. Appairer un iPhone et une Apple Watch simulés
+
+Xcode fournit souvent des paires toutes prêtes. Pour les voir :
+
+```bash
+xcrun simctl list pairs
+```
+
+Choisir une paire aux versions proches, par exemple iOS 18.1 avec watchOS 11.1, ou iOS 27.2 avec watchOS 27.2. S'il n'y en a pas, en créer une avec les identifiants donnés par `xcrun simctl list devices` :
+
+```bash
+xcrun simctl pair ID_DE_LA_MONTRE ID_DE_L_IPHONE
+```
+
+### 3. Lancer les apps
+
+Ouvrir `app/WakeSpell.xcodeproj`, puis, dans la barre du haut de Xcode :
+
+1. Schéma **WakeSpell** + l'iPhone de la paire, puis ⌘R.
+2. Schéma **WakeSpell WatchKit App** + la montre de la paire, puis ⌘R.
+3. Si l'app iPhone s'est fermée, la rouvrir depuis l'écran d'accueil du simulateur.
+
+« mismatched platform » à côté d'un appareil veut dire que le mauvais schéma est sélectionné. Cliquer sur une cible dans la liste TARGETS ne change pas le schéma.
+
+### 4. Lancer l'API
+
+Copier la configuration, puis choisir un mot de passe dans `api/.env` :
+
+```bash
+cp api/.env.example api/.env
+```
+
+Démarrer l'API, le broker MQTT et un faux ESP32 :
+
+```bash
+docker compose -f api/compose.yaml --profile simulateur up --build -d
+```
+
+Envoyer un sort. La réponse attendue ressemble à `{"spell":"tornado","deviceMs":3.3}` :
+
+```bash
+curl -X POST http://localhost:3000/spells -H 'Content-Type: application/json' -d '{"spell":"tornado"}'
+```
+
+Tout arrêter :
+
+```bash
+docker compose -f api/compose.yaml --profile simulateur down
+```
+
+Lancer les tests :
+
+```bash
+npm --prefix api install
+npm --prefix api test
+```
+
+## Ce qu'on peut faire aujourd'hui
+
+| | État |
+| --- | --- |
+| Programmer une alarme sur l'iPhone et la voir sur la montre | ✅ |
+| Combattre le boss en mode entraînement | ✅ avec un bouton dans le simulateur |
+| Lancer les sorts par gestes | ⚠️ codé, jamais testé sur une vraie montre |
+| Envoyer un sort à l'API, qui le transmet en MQTT | ✅ avec `curl` et un faux ESP32 |
+| Faire sonner le réveil à l'heure prévue | ❌ |
+| Envoyer les sorts de la montre à l'API | ❌ |
+| Allumer la LED du vrai ESP32 | ❌ |
+| Portail de statistiques | ❌ |
+
 ## Architecture
 
 ```mermaid
