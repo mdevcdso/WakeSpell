@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder.WatchKit.Storyboard" version="3.0" toolsVersion="25408" targetRuntime="watchKit" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="Hom-eC-trl">
+    <device id="watch38"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBWatchKitPlugin" version="25401"/>
+    </dependencies>
+    <scenes>
+        <!--WakeSpell-->
+        <scene sceneID="Hom-eS-cen">
+            <objects>
+                <controller identifier="Home" title="WakeSpell" id="Hom-eC-trl" customClass="HomeInterfaceController" customModule="WakeSpell_WatchKit_Extension">
+                    <items>
+                        <label alignment="left" text="Alarme" id="Hom-eL-tit"/>
+                        <label alignment="left" text="Aucune alarme" numberOfLines="0" id="Hom-eL-alm">
+                            <fontDescription key="font" type="system" pointSize="24"/>
+                        </label>
+                        <button width="1" alignment="left" verticalAlignment="bottom" title="Entraînement" id="Hom-eB-trn">
+                            <connections>
+                                <action selector="touchTraining" destination="Hom-eC-trl" id="Hom-eA-trn"/>
+                            </connections>
+                        </button>
+                    </items>
+                    <connections>
+                        <outlet property="alarmLabel" destination="Hom-eL-alm" id="Hom-eO-alm"/>
+                    </connections>
+                </controller>
+            </objects>
+            <point key="canvasLocation" x="-182" y="-150"/>
+        </scene>
+        <!--Battle-->
+        <scene sceneID="Bat-tS-cen">
+            <objects>
+                <controller identifier="Battle" id="Bat-tC-trl" customClass="BattleInterfaceController" customModule="WakeSpell_WatchKit_Extension">
+                    <items>
+                        <label alignment="left" text="Boss : 100 PV" id="Bat-tL-lif"/>
+                        <group width="1" height="8" alignment="left" radius="4" id="Bat-tG-bck">
+                            <items>
+                                <group width="1" height="8" alignment="left" radius="4" id="Bat-tG-bar">
+                                    <color key="backgroundColor" red="1" green="0.23137254901960785" blue="0.18823529411764706" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </group>
+                            </items>
+                            <color key="backgroundColor" white="0.25" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </group>
+                        <label alignment="center" text="Sort" id="Bat-tL-spl">
+                            <fontDescription key="font" type="system" pointSize="28"/>
+                        </label>
+                        <label alignment="center" text="Geste" textAlignment="center" numberOfLines="0" id="Bat-tL-ins"/>
+                        <button width="1" alignment="left" title="Lancer le sort" id="Bat-tB-cst">
+                            <connections>
+                                <action selector="touchCast" destination="Bat-tC-trl" id="Bat-tA-cst"/>
+                            </connections>
+                        </button>
+                    </items>
+                    <connections>
+                        <outlet property="castButton" destination="Bat-tB-cst" id="Bat-tO-cst"/>
+                        <outlet property="instructionLabel" destination="Bat-tL-ins" id="Bat-tO-ins"/>
+                        <outlet property="lifeBar" destination="Bat-tG-bar" id="Bat-tO-bar"/>
+                        <outlet property="lifeLabel" destination="Bat-tL-lif" id="Bat-tO-lif"/>
+                        <outlet property="spellLabel" destination="Bat-tL-spl" id="Bat-tO-spl"/>
+                    </connections>
+                </controller>
+            </objects>
+            <point key="canvasLocation" x="200" y="-150"/>
+        </scene>
+        <!--Result-->
+        <scene sceneID="Res-uS-cen">
+            <objects>
+                <controller identifier="Result" id="Res-uC-trl" customClass="ResultInterfaceController" customModule="WakeSpell_WatchKit_Extension">
+                    <items>
+                        <label alignment="center" text="Boss vaincu !" id="Res-uL-tit"/>
+                        <label alignment="center" verticalAlignment="center" text="28s" id="Res-uL-tim">
+                            <fontDescription key="font" type="system" pointSize="35"/>
+                        </label>
+                        <button width="1" alignment="left" verticalAlignment="bottom" title="Menu" id="Res-uB-cls">
+                            <connections>
+                                <action selector="handleClose" destination="Res-uC-trl" id="Res-uA-cls"/>
+                            </connections>
+                        </button>
+                    </items>
+                    <connections>
+                        <outlet property="timeLabel" destination="Res-uL-tim" id="Res-uO-tim"/>
+                    </connections>
+                </controller>
+            </objects>
+            <point key="canvasLocation" x="580" y="-150"/>
+        </scene>
+    </scenes>
+</document>

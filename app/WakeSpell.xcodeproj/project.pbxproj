@@ -1,0 +1,700 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3F8C3F9530C02C9F00600616 /* PhoneSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8C3F9430C02C8F00600616 /* PhoneSession.swift */; };
+		3F8C3F9730C02CAD00600616 /* Battle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8C3F9630C02CA300600616 /* Battle.swift */; };
+		3F8C3F9930C02CBB00600616 /* HomeInterfaceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8C3F9830C02CB900600616 /* HomeInterfaceController.swift */; };
+		3F8C3F9B30C02CC400600616 /* Spell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8C3F9A30C02CC300600616 /* Spell.swift */; };
+		3F8C3F9D30C02DA000600616 /* AlarmStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8C3F9C30C02D9A00600616 /* AlarmStore.swift */; };
+		3F8C3F9F30C02E0000600616 /* WatchSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8C3F9E30C02E0000600616 /* WatchSession.swift */; };
+		A30C62122CB96F5C00D9E55A /* BattleInterfaceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A30C62112CB96F5300D9E55A /* BattleInterfaceController.swift */; };
+		A30C62162CB96F6F00D9E55A /* ResultInterfaceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A30C62152CB96F6900D9E55A /* ResultInterfaceController.swift */; };
+		E0AE37C62B4C4373007AE4BE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AE37C52B4C4373007AE4BE /* AppDelegate.swift */; };
+		E0AE37C82B4C4373007AE4BE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AE37C72B4C4373007AE4BE /* SceneDelegate.swift */; };
+		E0AE37CA2B4C4373007AE4BE /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AE37C92B4C4373007AE4BE /* ViewController.swift */; };
+		E0AE37CD2B4C4373007AE4BE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E0AE37CB2B4C4373007AE4BE /* Main.storyboard */; };
+		E0AE37CF2B4C4375007AE4BE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0AE37CE2B4C4375007AE4BE /* Assets.xcassets */; };
+		E0AE37D22B4C4375007AE4BE /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E0AE37D02B4C4375007AE4BE /* LaunchScreen.storyboard */; };
+		E0AE37D72B4C4375007AE4BE /* WakeSpell WatchKit App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = E0AE37D62B4C4375007AE4BE /* WakeSpell WatchKit App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E0AE37DD2B4C4375007AE4BE /* Interface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E0AE37DB2B4C4375007AE4BE /* Interface.storyboard */; };
+		E0AE37DF2B4C4376007AE4BE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0AE37DE2B4C4376007AE4BE /* Assets.xcassets */; };
+		E0AE37E52B4C4376007AE4BE /* WakeSpell WatchKit Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = E0AE37E42B4C4376007AE4BE /* WakeSpell WatchKit Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E0AE37EC2B4C4376007AE4BE /* ExtensionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AE37EB2B4C4376007AE4BE /* ExtensionDelegate.swift */; };
+		E0AE37EE2B4C4376007AE4BE /* SpellDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0AE37ED2B4C4376007AE4BE /* SpellDetector.swift */; };
+		E0AE37F02B4C4377007AE4BE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0AE37EF2B4C4377007AE4BE /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E0AE37D82B4C4375007AE4BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E0AE37BA2B4C4373007AE4BE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E0AE37D52B4C4375007AE4BE;
+			remoteInfo = "WakeSpell WatchKit App";
+		};
+		E0AE37E62B4C4376007AE4BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E0AE37BA2B4C4373007AE4BE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E0AE37E32B4C4376007AE4BE;
+			remoteInfo = "WakeSpell WatchKit Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E0AE37F72B4C4377007AE4BE /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E0AE37E52B4C4376007AE4BE /* WakeSpell WatchKit Extension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0AE37FB2B4C4377007AE4BE /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				E0AE37D72B4C4375007AE4BE /* WakeSpell WatchKit App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		3F8C3F9430C02C8F00600616 /* PhoneSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSession.swift; sourceTree = "<group>"; };
+		3F8C3F9630C02CA300600616 /* Battle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Battle.swift; sourceTree = "<group>"; };
+		3F8C3F9830C02CB900600616 /* HomeInterfaceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeInterfaceController.swift; sourceTree = "<group>"; };
+		3F8C3F9A30C02CC300600616 /* Spell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spell.swift; sourceTree = "<group>"; };
+		3F8C3F9C30C02D9A00600616 /* AlarmStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmStore.swift; sourceTree = "<group>"; };
+		3F8C3F9E30C02E0000600616 /* WatchSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSession.swift; sourceTree = "<group>"; };
+		A30C62112CB96F5300D9E55A /* BattleInterfaceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleInterfaceController.swift; sourceTree = "<group>"; };
+		A30C62152CB96F6900D9E55A /* ResultInterfaceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultInterfaceController.swift; sourceTree = "<group>"; };
+		E0AE37C22B4C4373007AE4BE /* WakeSpell.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WakeSpell.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0AE37C52B4C4373007AE4BE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E0AE37C72B4C4373007AE4BE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		E0AE37C92B4C4373007AE4BE /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		E0AE37CC2B4C4373007AE4BE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		E0AE37CE2B4C4375007AE4BE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E0AE37D12B4C4375007AE4BE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		E0AE37D32B4C4375007AE4BE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E0AE37D62B4C4375007AE4BE /* WakeSpell WatchKit App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WakeSpell WatchKit App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0AE37DC2B4C4375007AE4BE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Interface.storyboard; sourceTree = "<group>"; };
+		E0AE37DE2B4C4376007AE4BE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E0AE37E42B4C4376007AE4BE /* WakeSpell WatchKit Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "WakeSpell WatchKit Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0AE37EB2B4C4376007AE4BE /* ExtensionDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionDelegate.swift; sourceTree = "<group>"; };
+		E0AE37ED2B4C4376007AE4BE /* SpellDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellDetector.swift; sourceTree = "<group>"; };
+		E0AE37EF2B4C4377007AE4BE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E0AE37F12B4C4377007AE4BE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E0AE37BF2B4C4373007AE4BE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0AE37E12B4C4376007AE4BE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E0AE37B92B4C4373007AE4BE = {
+			isa = PBXGroup;
+			children = (
+				E0AE37C42B4C4373007AE4BE /* WakeSpell */,
+				E0AE37DA2B4C4375007AE4BE /* WakeSpell WatchKit App */,
+				E0AE37E82B4C4376007AE4BE /* WakeSpell WatchKit Extension */,
+				E0AE37C32B4C4373007AE4BE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E0AE37C32B4C4373007AE4BE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E0AE37C22B4C4373007AE4BE /* WakeSpell.app */,
+				E0AE37D62B4C4375007AE4BE /* WakeSpell WatchKit App.app */,
+				E0AE37E42B4C4376007AE4BE /* WakeSpell WatchKit Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E0AE37C42B4C4373007AE4BE /* WakeSpell */ = {
+			isa = PBXGroup;
+			children = (
+				3F8C3F9C30C02D9A00600616 /* AlarmStore.swift */,
+				3F8C3F9E30C02E0000600616 /* WatchSession.swift */,
+				E0AE37C52B4C4373007AE4BE /* AppDelegate.swift */,
+				E0AE37C72B4C4373007AE4BE /* SceneDelegate.swift */,
+				E0AE37C92B4C4373007AE4BE /* ViewController.swift */,
+				E0AE37CB2B4C4373007AE4BE /* Main.storyboard */,
+				E0AE37CE2B4C4375007AE4BE /* Assets.xcassets */,
+				E0AE37D02B4C4375007AE4BE /* LaunchScreen.storyboard */,
+				E0AE37D32B4C4375007AE4BE /* Info.plist */,
+			);
+			path = WakeSpell;
+			sourceTree = "<group>";
+		};
+		E0AE37DA2B4C4375007AE4BE /* WakeSpell WatchKit App */ = {
+			isa = PBXGroup;
+			children = (
+				E0AE37DB2B4C4375007AE4BE /* Interface.storyboard */,
+				E0AE37DE2B4C4376007AE4BE /* Assets.xcassets */,
+			);
+			path = "WakeSpell WatchKit App";
+			sourceTree = "<group>";
+		};
+		E0AE37E82B4C4376007AE4BE /* WakeSpell WatchKit Extension */ = {
+			isa = PBXGroup;
+			children = (
+				3F8C3F9A30C02CC300600616 /* Spell.swift */,
+				3F8C3F9830C02CB900600616 /* HomeInterfaceController.swift */,
+				3F8C3F9630C02CA300600616 /* Battle.swift */,
+				3F8C3F9430C02C8F00600616 /* PhoneSession.swift */,
+				A30C62152CB96F6900D9E55A /* ResultInterfaceController.swift */,
+				A30C62112CB96F5300D9E55A /* BattleInterfaceController.swift */,
+				E0AE37EB2B4C4376007AE4BE /* ExtensionDelegate.swift */,
+				E0AE37ED2B4C4376007AE4BE /* SpellDetector.swift */,
+				E0AE37EF2B4C4377007AE4BE /* Assets.xcassets */,
+				E0AE37F12B4C4377007AE4BE /* Info.plist */,
+			);
+			path = "WakeSpell WatchKit Extension";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E0AE37C12B4C4373007AE4BE /* WakeSpell */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E0AE37FC2B4C4377007AE4BE /* Build configuration list for PBXNativeTarget "WakeSpell" */;
+			buildPhases = (
+				E0AE37BE2B4C4373007AE4BE /* Sources */,
+				E0AE37BF2B4C4373007AE4BE /* Frameworks */,
+				E0AE37C02B4C4373007AE4BE /* Resources */,
+				E0AE37FB2B4C4377007AE4BE /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E0AE37D92B4C4375007AE4BE /* PBXTargetDependency */,
+			);
+			name = WakeSpell;
+			productName = WakeSpell;
+			productReference = E0AE37C22B4C4373007AE4BE /* WakeSpell.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E0AE37D52B4C4375007AE4BE /* WakeSpell WatchKit App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E0AE37F82B4C4377007AE4BE /* Build configuration list for PBXNativeTarget "WakeSpell WatchKit App" */;
+			buildPhases = (
+				E0AE37D42B4C4375007AE4BE /* Resources */,
+				E0AE37F72B4C4377007AE4BE /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E0AE37E72B4C4376007AE4BE /* PBXTargetDependency */,
+			);
+			name = "WakeSpell WatchKit App";
+			productName = "WakeSpell WatchKit App";
+			productReference = E0AE37D62B4C4375007AE4BE /* WakeSpell WatchKit App.app */;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
+		E0AE37E32B4C4376007AE4BE /* WakeSpell WatchKit Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E0AE37F42B4C4377007AE4BE /* Build configuration list for PBXNativeTarget "WakeSpell WatchKit Extension" */;
+			buildPhases = (
+				E0AE37E02B4C4376007AE4BE /* Sources */,
+				E0AE37E12B4C4376007AE4BE /* Frameworks */,
+				E0AE37E22B4C4376007AE4BE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "WakeSpell WatchKit Extension";
+			productName = "WakeSpell WatchKit Extension";
+			productReference = E0AE37E42B4C4376007AE4BE /* WakeSpell WatchKit Extension.appex */;
+			productType = "com.apple.product-type.watchkit2-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E0AE37BA2B4C4373007AE4BE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1330;
+				LastUpgradeCheck = 1330;
+				TargetAttributes = {
+					E0AE37C12B4C4373007AE4BE = {
+						CreatedOnToolsVersion = 13.3;
+					};
+					E0AE37D52B4C4375007AE4BE = {
+						CreatedOnToolsVersion = 13.3;
+					};
+					E0AE37E32B4C4376007AE4BE = {
+						CreatedOnToolsVersion = 13.3;
+					};
+				};
+			};
+			buildConfigurationList = E0AE37BD2B4C4373007AE4BE /* Build configuration list for PBXProject "WakeSpell" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E0AE37B92B4C4373007AE4BE;
+			productRefGroup = E0AE37C32B4C4373007AE4BE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E0AE37C12B4C4373007AE4BE /* WakeSpell */,
+				E0AE37D52B4C4375007AE4BE /* WakeSpell WatchKit App */,
+				E0AE37E32B4C4376007AE4BE /* WakeSpell WatchKit Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E0AE37C02B4C4373007AE4BE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0AE37D22B4C4375007AE4BE /* LaunchScreen.storyboard in Resources */,
+				E0AE37CF2B4C4375007AE4BE /* Assets.xcassets in Resources */,
+				E0AE37CD2B4C4373007AE4BE /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0AE37D42B4C4375007AE4BE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0AE37DF2B4C4376007AE4BE /* Assets.xcassets in Resources */,
+				E0AE37DD2B4C4375007AE4BE /* Interface.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0AE37E22B4C4376007AE4BE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0AE37F02B4C4377007AE4BE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E0AE37BE2B4C4373007AE4BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F8C3F9D30C02DA000600616 /* AlarmStore.swift in Sources */,
+				3F8C3F9F30C02E0000600616 /* WatchSession.swift in Sources */,
+				E0AE37CA2B4C4373007AE4BE /* ViewController.swift in Sources */,
+				E0AE37C62B4C4373007AE4BE /* AppDelegate.swift in Sources */,
+				E0AE37C82B4C4373007AE4BE /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0AE37E02B4C4376007AE4BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30C62162CB96F6F00D9E55A /* ResultInterfaceController.swift in Sources */,
+				3F8C3F9930C02CBB00600616 /* HomeInterfaceController.swift in Sources */,
+				E0AE37EC2B4C4376007AE4BE /* ExtensionDelegate.swift in Sources */,
+				3F8C3F9B30C02CC400600616 /* Spell.swift in Sources */,
+				3F8C3F9730C02CAD00600616 /* Battle.swift in Sources */,
+				E0AE37EE2B4C4376007AE4BE /* SpellDetector.swift in Sources */,
+				3F8C3F9530C02C9F00600616 /* PhoneSession.swift in Sources */,
+				A30C62122CB96F5C00D9E55A /* BattleInterfaceController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E0AE37D92B4C4375007AE4BE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E0AE37D52B4C4375007AE4BE /* WakeSpell WatchKit App */;
+			targetProxy = E0AE37D82B4C4375007AE4BE /* PBXContainerItemProxy */;
+		};
+		E0AE37E72B4C4376007AE4BE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E0AE37E32B4C4376007AE4BE /* WakeSpell WatchKit Extension */;
+			targetProxy = E0AE37E62B4C4376007AE4BE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		E0AE37CB2B4C4373007AE4BE /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E0AE37CC2B4C4373007AE4BE /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		E0AE37D02B4C4375007AE4BE /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E0AE37D12B4C4375007AE4BE /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		E0AE37DB2B4C4375007AE4BE /* Interface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E0AE37DC2B4C4375007AE4BE /* Base */,
+			);
+			name = Interface.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		E0AE37F22B4C4377007AE4BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E0AE37F32B4C4377007AE4BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		E0AE37F52B4C4377007AE4BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WakeSpell WatchKit Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = WakeSpell;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKExtensionDelegateClassName = "$(PRODUCT_MODULE_NAME).ExtensionDelegate";
+				INFOPLIST_KEY_NSMotionUsageDescription = "WakeSpell utilise les mouvements du poignet pour reconnaître les sorts.";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esgi.WakeSpell.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		E0AE37F62B4C4377007AE4BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WakeSpell WatchKit Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = WakeSpell;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKExtensionDelegateClassName = "$(PRODUCT_MODULE_NAME).ExtensionDelegate";
+				INFOPLIST_KEY_NSMotionUsageDescription = "WakeSpell utilise les mouvements du poignet pour reconnaître les sorts.";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esgi.WakeSpell.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+		E0AE37F92B4C4377007AE4BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IBSC_MODULE = WakeSpell_WatchKit_Extension;
+				INFOPLIST_KEY_CFBundleDisplayName = WakeSpell;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.esgi.WakeSpell;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esgi.WakeSpell.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Debug;
+		};
+		E0AE37FA2B4C4377007AE4BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IBSC_MODULE = WakeSpell_WatchKit_Extension;
+				INFOPLIST_KEY_CFBundleDisplayName = WakeSpell;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.esgi.WakeSpell;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esgi.WakeSpell.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 9.0;
+			};
+			name = Release;
+		};
+		E0AE37FD2B4C4377007AE4BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WakeSpell/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esgi.WakeSpell;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E0AE37FE2B4C4377007AE4BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WakeSpell/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.esgi.WakeSpell;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E0AE37BD2B4C4373007AE4BE /* Build configuration list for PBXProject "WakeSpell" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0AE37F22B4C4377007AE4BE /* Debug */,
+				E0AE37F32B4C4377007AE4BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E0AE37F42B4C4377007AE4BE /* Build configuration list for PBXNativeTarget "WakeSpell WatchKit Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0AE37F52B4C4377007AE4BE /* Debug */,
+				E0AE37F62B4C4377007AE4BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E0AE37F82B4C4377007AE4BE /* Build configuration list for PBXNativeTarget "WakeSpell WatchKit App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0AE37F92B4C4377007AE4BE /* Debug */,
+				E0AE37FA2B4C4377007AE4BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E0AE37FC2B4C4377007AE4BE /* Build configuration list for PBXNativeTarget "WakeSpell" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0AE37FD2B4C4377007AE4BE /* Debug */,
+				E0AE37FE2B4C4377007AE4BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E0AE37BA2B4C4373007AE4BE /* Project object */;
+}
