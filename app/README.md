@@ -10,9 +10,7 @@ Ouvrir `WakeSpell.xcodeproj` dans Xcode. Le projet part de la base storyboard + 
 
 ## Lancer le projet
 
-1. Choisir un iPhone simulé **appairé** à une Apple Watch (Window › Devices and Simulators).
-2. Lancer le schéma `WakeSpell` sur l'iPhone.
-3. Lancer le schéma `WakeSpell WatchKit App` sur la montre appairée.
+Voir [Démarrer](../README.md#démarrer) dans le README principal : appairage des simulateurs et choix des schémas.
 
 Le simulateur n'a pas de capteurs de mouvement : un bouton « Lancer le sort » y remplace les gestes. Il est masqué sur une vraie montre.
 
