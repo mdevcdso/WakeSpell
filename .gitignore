@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Xcode / Swift
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# ESP32 (PlatformIO)
+.pio/
+.vscode/
+
+# API
+node_modules/
+__pycache__/
+.venv/
+*.log
+
+# Secrets : ne jamais les commiter (Wi-Fi, MQTT, certificats, clés)
+.env
+.env.*
+!.env.example
+secrets.h
+*.pem
+*.key
+*.p12
+*.mobileprovision
