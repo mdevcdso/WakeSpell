@@ -88,14 +88,14 @@ npm --prefix api test
 
 | | État |
 | --- | --- |
-| Programmer une alarme sur l'iPhone et la voir sur la montre | ✅ |
-| Combattre le boss en mode entraînement | ✅ avec un bouton dans le simulateur |
-| Lancer les sorts par gestes | ⚠️ codé, jamais testé sur une vraie montre |
-| Envoyer un sort à l'API, qui le transmet en MQTT | ✅ avec `curl` et un faux ESP32 |
-| Faire sonner le réveil à l'heure prévue | ❌ |
-| Envoyer les sorts de la montre à l'API | ❌ |
-| Allumer la LED du vrai ESP32 | ❌ |
-| Portail de statistiques | ❌ |
+| Programmer une alarme sur l'iPhone et la voir sur la montre | FAIT |
+| Combattre le boss en mode entraînement | FAIT avec un bouton dans le simulateur |
+| Lancer les sorts par gestes | codé, jamais testé sur une vraie montre |
+| Envoyer un sort à l'API, qui le transmet en MQTT | FAIT avec `curl` et un faux ESP32 |
+| Faire sonner le réveil à l'heure prévue | A DEVELOPPER |
+| Envoyer les sorts de la montre à l'API | A DEVELOPPER |
+| Allumer la LED du vrai ESP32 | A DEVELOPPER |
+| Portail de statistiques | A DEVELOPPER |
 
 ## Architecture
 
