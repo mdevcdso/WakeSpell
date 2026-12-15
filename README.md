@@ -39,10 +39,14 @@ flowchart LR
 
 Valider la chaîne montre → API → LED de l'ESP32 et mesurer la latence.
 
-- [ ] La montre envoie une requête à l'API
-- [ ] L'API publie un message MQTT
-- [ ] L'ESP32 reçoit le message et allume la LED
-- [ ] Mesurer la latence de bout en bout
+Les messages échangés sont décrits dans [`api/README.md`](api/README.md) : chaque tâche peut avancer séparément.
+
+- [x] API et broker MQTT, testés avec un faux ESP32
+- [ ] **Firmware** (`firmware/`) : se connecter au Wi-Fi et au broker, allumer la LED à la réception d'un sort, puis envoyer la confirmation
+- [ ] **Montre** (`app/`) : envoyer le sort à l'API quand il réussit, dans `castSpell()` de `BattleInterfaceController.swift`
+- [ ] **Latence** : mesurer sur la montre le temps entre l'envoi et la réponse, et le comparer à `deviceMs`
+- [ ] **HTTPS** : l'API est en HTTP pour l'instant
+- [ ] **Intégration continue** : compiler l'app et lancer les tests de l'API (`npm test`)
 
 ## Travailler à plusieurs
 
